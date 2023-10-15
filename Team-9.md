@@ -21,7 +21,7 @@ td.td1 {border-style: solid; border-width: 1.0px 1.0px 1.0px 1.0px; border-color
 <body>
 
 
-1] Sumit Saurabh. |  
+Name | Sumit Saurabh.
 -- | --
 Roll Number | 229.
 USN No. | 01fe23bme064
@@ -30,7 +30,7 @@ USN No. | 01fe23bme064
   |  
   |  
   |  
-2] P.Lalith Kumar Suthar. |  
+Name | P.Lalith Kumar Suthar.
 Roll Number | 267.
 USN No. | 01fe23bbt037
   |  
@@ -38,7 +38,7 @@ USN No. | 01fe23bbt037
   |  
   |  
   |  
-3] Vishnavi Joshi. |  
+Name | Vishnavi Joshi.
 Roll Number | 228.
 USN No. | 01fe23bme063
   |  
@@ -46,7 +46,7 @@ USN No. | 01fe23bme063
   |  
   |  
   |  
-4] Leon Camilo. |  
+Name | Leon Camilo.
 Roll Number | 216.
 USN No. | 01fe23bme017
   |  
@@ -54,7 +54,7 @@ USN No. | 01fe23bme017
   |  
   |  
   |  
-5] Manikant Kulkarni. |  
+Name | Manikant Kulkarni.
 Roll Number | 266
 USN No. | 01fe23bbt036
 
