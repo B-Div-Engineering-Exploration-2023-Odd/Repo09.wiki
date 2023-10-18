@@ -2,31 +2,30 @@
 
 
 
-
-
 <google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
   | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
-1 | What limits the memory capacity of path memorising bot? | the robot's memory capacity is limited by the number of waypoints or steps it |   |   | yes
-  |   | can remeber. |   |   |  
-2 | what constraints the robot's movement range for path memorisation? | the robot is constrained by its physical movement range and can only |   |   | yes
-  |   | memorise and follow paths within this operational area. |   |   |  
-3 | how does the accuracy of sensors impact path memorisation? | the accuracy and range of robot's sensors (eg:cameras,LiDAR)can affect |   |   | yes
-  |   | its ability to percieve the environment and memorise paths accurately. |   |   |  
-4 | what transportation related objectives do path memorising robots fulfil within | the robots optimise logistics by autonomously transporting goods within | yes |   |  
-  | facilities or warehouses? | warehouses ,increasing efficiency and and reducing manual labour. |   |   |  
-5 | what is primary objective of path memorising robots in waste management? | they primarily collect and transport waste bins,reducing the need for manual | yes |   |  
-  |   | handling and improving collection efficiency. |   |   |  
-6 | How do these robots enhance visitor experience in museums,theme parks or | the robots offer interactive exhibits,guided tours and information | yes |   |  
-  | other educational venues? | dissemination,enhancing the educational and entertainment experience for |   |   |  
-  |   | visitors. |   |   |  
-7 | how do path memorizing bots navigate through their environment and what technologies do | robots use wireless communication for real time data exchange,enhancing |   | yes |  
-  | they use for this purpose? | remote control and task updates. |   |   |  
-8 | what is the significance of path recording in the operation of autonomous robots? | it enables precise navigation and obstacle avoidance for autonomous robots |   | yes |  
-  |   | typically stored as waypoints or maps. |   |   |  
-9 | what type of data do pm robots collect from their surroundings and assembly | they collect environmental and sensor data (eg:temp),used in mapping, |   |   |  
-  | processses? | environmental monitoring,and safety assessment. |   | yes |  
-10 | what are ex of industries for environmental monitoring robots? | agriculture(crop monitoring),oil and gas(pipeline inspection) etc... |   |   |  
-
+1 | What should be the dimensions of the bot? | At the times when I'll not be using the bot, it must get fit in a small |   |   | yes
+  |   | compartment of 2x1x1 feet. |   |   |  
+2 | How would you like to operate the bot? | If I could run the bot by just tapping one button on my phone, or computer, it'd | yes |   |  
+  |   | be pretty cool. |   |   |  
+3 | Do you want it to sense obstacles and act accordingly? | Yes! it must sense anything coming its way and act accordingly depending on | yes |   |  
+  |   | what has it came across. |   |   |  
+4 | Do you want an indication to tell you if your bot is active or inactive. | Yes! it 'd be really helpful if the bot could give and indication about switching on | yes |   |  
+  |   | and switching off and also when running out of battery. |   |   |  
+5 | Do you want it to be trackable through GPS? | Yes, i'd like to keep an account of where the bot is going. | yes |   |  
+  |   |   |   |   |  
+6 | How do you want the bot to be powered? | If it could have a rechargeable battery, it'd be cool. |   |   | yes
+  |   |   |   |   |  
+  |   |   |   |   |  
+7 | What is the minimum battery capacity you're looking for? | It should be atleast 6000mAh. |   |   | yes
+  |   |   |   |   |  
+8 | What are the extra activities that you'd like the bot to perform along with following | The bot would come handy if it could go out and shop for vegitables, help me |   | yes |  
+  | the path? | getting the balls back to the launch macine while practicing for baseball, carry |   |   |  
+  |   | my gym equipments like, shaker bottle, towel, bar-grips along with my phone |   |   |  
+  |   | and energy drink to where ever I go in the gym. | yes |   |  
+9 | Do you want it to have a camera in it? | Yes, at the times when i'll be sending it to buy some vegies, i'd like to see |   |   |  
+  |   | which path is it following. |   |   |  
+10 | What is your budget for this bot? | I can spend nothing more than 5000/- for this bot. |   |   | yes
 
