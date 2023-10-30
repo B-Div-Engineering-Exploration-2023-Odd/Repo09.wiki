@@ -3,6 +3,7 @@
 
 
 <google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
   | PARTS | MECHANISM | LINKS 
 -- | -- | -- | -- | -- | --
 1 | ARDUINO MEGA 2560 |  Control a singular function in a device. It does this by interpreting data it receives from its I/O peripherals using its central processor  | https://docs.arduino.cc/hardware/mega-2560
