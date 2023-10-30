@@ -1,4 +1,6 @@
-#PROBLEM DEFINITION                                                                                                                                                                               Design a path-memorizing bot that can memorize the number of wave points or steps it can remember and follow its path within the operation area.
+#PROBLEM DEFINITION    
+
+                                                                                                                                                                           Design a path-memorizing bot that can memorize the number of wave points or steps it can remember and follow its path within the operation area.
 It should use wireless communication for enhancing remote control and performing tasks, should be able to autonomously transport the goods within the warehouse, and hence reduce manual labor. 
 It should possess precise navigation and obstacle avoidance. It should collect environmental data, and preserve and sense it.
 it should establish constant communication with the user and pass all the information regarding the path it is following and 
