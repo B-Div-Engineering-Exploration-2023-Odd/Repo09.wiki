@@ -20,7 +20,7 @@ Name | Sumit Saurabh
 Roll Number | 229
 USN No. | 01fe23bme064
   |  
-Name | P. LALITH Kumar Suthar
+Name | P. Lalith Kumar Suthar
 Roll Number | 267
 USN No. | 01fe23bbt037
   |   
