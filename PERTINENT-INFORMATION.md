@@ -40,3 +40,11 @@
     <td><a href="https://science.howstuffworks.com/transport/engines-equipment/gear.htm">Learn more</a></td>
   </tr>
 </table>
+
+<h3 style="font-family:verdana;">Important information about path memorising robot click below links to view</h3>
+<a href="https://forums.adafruit.com/viewtopic.php?p=447064&hilit=maze+solving+robot#p447064">link 1</a>
+
+
+<h3 style="font-family:verdana;">Designing and Making Ideas-Images</h3>
+<img src="https://thinkrobotics.com/cdn/shop/files/6391ace427ade714b70fb966024ae804_6090506d-c109-453f-9283-ebd4644a0d4e_jpg_720x.webp?v=1687323739" alt="inspiration 1" style="width:150px;height:150px;"><img src="https://probots.co.in/pub/media/catalog/product/cache/d8ddd0f9b0cd008b57085cd218b48832/m/i/mini_rc_4_mecanum_wheel_drive_robot_car_chassis_kit_unassembled_diy-1.jpg" alt="inspiration 2" style="width:150px;height:150px;">
+
