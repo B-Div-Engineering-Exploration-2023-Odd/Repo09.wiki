@@ -13,7 +13,7 @@ The owner wants a multipurpose robot , so a path-memorizing robot is in developm
 Sl.No| Questions | Answers | Objective/Function/Constraint
 -- | -- | -- | -- |
 1 | What should be the dimensions of the bot? | Dimensions :1ft X 0.6ft X 0.1ft  | Constraint 
-  |   |   | 
+  |   |   | 
 2 | Should the robot be automatic or manual? | The Machine should be semiautomatic | Objective 
   |   |   | 
 3 | Do you want it to sense obstacles and act accordingly? | Yes! it must sense anything coming its way and act accordingly| Objective
@@ -31,6 +31,9 @@ Sl.No| Questions | Answers | Objective/Function/Constraint
 9 | Do you want it to have a camera in it? | Yes , i need the visuals of what the robot is picking and where it drops the object | Objective |
   |   |   | 
 10 | What is your budget for this bot? | I can spend nothing more than 7000/- for this bot. | Constraint
+
+
+
 
 <h2>1.2 PROBLEM DEFINITION VERSION 1</h2>                                                                                                                                                                           <p>Design a path-memorizing bot that can memorize the number of wave points or steps it can remember and follow its path within the operation area.
 <br>It should weigh not more than 5Kgs. 
