@@ -32,16 +32,16 @@ Sl.No| Questions | Answers | Objective/Function/Constraint
   |   |   | 
 10 | What is your budget for this bot? | I can spend nothing more than 7000/- for this bot. | Constraint
 
-<h2>#PROBLEM DEFINITION VERSION 1</h2>                                                                                                                                                                           <p>Design a path-memorizing bot that can memorize the number of wave points or steps it can remember and follow its path within the operation area.
+<h2>1.2 PROBLEM DEFINITION VERSION 1</h2>                                                                                                                                                                           <p>Design a path-memorizing bot that can memorize the number of wave points or steps it can remember and follow its path within the operation area.
 <br>It should weigh not more than 5Kgs. 
 <br>And it should be handy i.e., its dimensions should be 0.8 x 0.5 x 0.16 feet.</p>   
 
-<h2>#PROBLEM DEFINITION VERSION 2</h2>
+<h2>1.3 PROBLEM DEFINITION VERSION 2</h2>
 <p>It should use wireless communication for enhancing remote control and performing tasks, should be able to autonomously transport the goods within the warehouse, and hence reduce manual labor.
 <br>It should have a battery capacity of around 3000mAh.
 </p>
 
-<h2>#PROBLEM DEFINITION VERSION 3</h2>
+<h2>1.4 PROBLEM DEFINITION VERSION 3</h2>
 <p>It should possess precise navigation and obstacle avoidance. It should collect environmental data, and preserve and sense it.
 <br>It should establish constant communication with the user and pass all the information regarding the path it is following and 
 the obstacles it has come across. It should be able to interact with the obstacles as per the user's wish.
