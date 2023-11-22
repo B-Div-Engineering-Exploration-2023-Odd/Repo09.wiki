@@ -76,7 +76,7 @@ src="https://probots.co.in/pub/media/catalog/product/cache/d8ddd0f9b0cd008b57085
 
 <img src="https://cdn.vox-cdn.com/thumbor/mcepcxJUVdtXW9ATgnBH2Gdy2BY=/0x0:5040x3360/800x533/filters:focal(2520x1680:2521x1681)/cdn.vox-cdn.com/uploads/chorus_asset/file/23101140/Large_49094_HyundaiMotorGroupRevealMobileEccentricDroidMobEDanAll_NewMobilityPlatformforVersatileApplications.jpg" alt="inspiration 8" width="300" height="300">
 
-<h3 style="font-family:verdana;">1.4 REFERENCE</h3>
+<h3 style="font-family:verdana;">1.4 REFERENCE </h3>
 <p>[1] Wang, C., Liu, X., Yang, X., Hu, F., Jiang, A., Yang, C.: Trajectory tracking of an omnidirectionalwheeled mobile robot using a model predictive control strategy. Appl. Sci. 8(2), 231 (2018)
 <br>[2] Optimalpathplanningin realtime fordynamic buildingfire rescue operations using wireless
 sensors and visual guidance Author linksopen overlaypanelJui-ShengChouMin- YuanChengYoMinHsiehI-TungYangHsin-TingHsu2019
