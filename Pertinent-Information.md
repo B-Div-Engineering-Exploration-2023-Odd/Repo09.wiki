@@ -1,3 +1,4 @@
+<h1> 1.1 Parts and Their Mechanism </h> 
 <table>
   <tr>
     <th>PARTS</th>
@@ -41,7 +42,7 @@
   </tr>
 </table>
 
-<h3 style="font-family:verdana;">AS PATH FOLLOWING ROBOT WITH A ROBOTIC ARM IS A COMBINATION OF ROBOTS , HERE SOME LINKS TO RELEVANT INFORMATION</h3>
+<h3 style="font-family:verdana;"> 1.2 AS PATH FOLLOWING ROBOT WITH A ROBOTIC ARM IS A COMBINATION OF ROBOTS , HERE SOME LINKS TO RELEVANT INFORMATION</h3>
 <a href="https://forums.adafruit.com/viewtopic.php?p=447064&hilit=maze+solving+robot#p447064">Maze Solving Robot Design 1</a>
 <br>
 <a href="https://www.instructables.com/Maze-Solving-Robot-2/">Maze Solving Robot Design 2</a>
@@ -57,7 +58,7 @@
 <a href="https://www.instructables.com/Hacking-the-Lego-Mindstorms-RCX-With-an-Arduino-Pa-1/">Line Following Robot</a>
 
 
-<h3 style="font-family:verdana;">DESIGNING AND MAKING IDEAS-IMAGES</h3>
+<h3 style="font-family:verdana;">1.3 DESIGNING AND MAKING IDEAS-IMAGES</h3>
 
 <img src="https://thinkrobotics.com/cdn/shop/files/6391ace427ade714b70fb966024ae804_6090506d-c109-453f-9283-ebd4644a0d4e_jpg_720x.webp?v=1687323739" alt="inspiration 1" width="300" height="300">
 <img 
@@ -75,7 +76,7 @@ src="https://probots.co.in/pub/media/catalog/product/cache/d8ddd0f9b0cd008b57085
 
 <img src="https://cdn.vox-cdn.com/thumbor/mcepcxJUVdtXW9ATgnBH2Gdy2BY=/0x0:5040x3360/800x533/filters:focal(2520x1680:2521x1681)/cdn.vox-cdn.com/uploads/chorus_asset/file/23101140/Large_49094_HyundaiMotorGroupRevealMobileEccentricDroidMobEDanAll_NewMobilityPlatformforVersatileApplications.jpg" alt="inspiration 8" width="300" height="300">
 
-<h3 style="font-family:verdana;">REFERENCE</h3>
+<h3 style="font-family:verdana;">1.4 REFERENCE</h3>
 <p>[1] Wang, C., Liu, X., Yang, X., Hu, F., Jiang, A., Yang, C.: Trajectory tracking of an omnidirectionalwheeled mobile robot using a model predictive control strategy. Appl. Sci. 8(2), 231 (2018)
 <br>[2] Optimalpathplanningin realtime fordynamic buildingfire rescue operations using wireless
 sensors and visual guidance Author linksopen overlaypanelJui-ShengChouMin- YuanChengYoMinHsiehI-TungYangHsin-TingHsu2019
