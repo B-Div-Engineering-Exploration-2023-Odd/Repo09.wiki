@@ -42,7 +42,8 @@
   </tr>
 </table>
 
-<h3 style="font-family:verdana;"> 1.2 AS PATH FOLLOWING ROBOT WITH A ROBOTIC ARM IS A COMBINATION OF ROBOTS , HERE SOME LINKS TO RELEVANT INFORMATION</h3>
+<h3 style="font-family:verdana;"> 1.2 HERE SOME LINKS TO RELEVANT INFORMATION</h3>
+<h5>AS PATH FOLLOWING ROBOT WITH A ROBOTIC ARM IS A COMBINATION OF ROBOTS ALL THESE INFORMATION CAN BE OF USE</h5>
 <a href="https://forums.adafruit.com/viewtopic.php?p=447064&hilit=maze+solving+robot#p447064">Maze Solving Robot Design 1</a>
 <br>
 <a href="https://www.instructables.com/Maze-Solving-Robot-2/">Maze Solving Robot Design 2</a>
