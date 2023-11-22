@@ -21,16 +21,13 @@ Sl.No| Questions | Answers | Objective/Function/Constraint
   |   | and switching off and also when running out of battery. | 
 5 | Do you want it to be trackable through GPS? | Yes, I'd like to keep an account of where the bot is going. | Objective
   |   |   | 
-6 | How do you want the bot to be powered? | If it could have a rechargeable battery, it'd be cool. | Constraint
+6 | How do you want the bot to be powered? | a rechargeable battery, would be nice. | Constraint
   |   |   | 
-  |   |   |  
 7 | What is the minimum battery capacity you're looking for? | It should be at least 6000mAh. | Constraint
   |   |   | 
-8 | What are the extra activities that you'd like the bot to perform along with the following | The bot would come in handy if it could go out and shop for vegetables, help me | Function 
-  | the path? | getting the balls back to the launch machine while practicing for baseball, carry | 
-  |   | My gym equipment like a shaker bottle, towel, bar grips along with my phone | 
-  |   | and energy drink to wherever I go in the gym. |  
-9 | Do you want it to have a camera in it? | Yes, at the times when I'll be sending it to buy some veggies, I'd like to see | Objective |
-  |   | Which path is it following. | 
-10 | What is your budget for this bot? | I can spend nothing more than 5000/- for this bot. | Constraint
+8 |What other features are expected? | The bot would come in handy if it could assist me with other activities like in sports to hold my things and bring it to me when needed | Function 
+  |   |   | 
+9 | Do you want it to have a camera in it? | Yes , i need the visuals of what the robot is picking and where it drops the object | Objective |
+  |   |   | 
+10 | What is your budget for this bot? | I can spend nothing more than 7000/- for this bot. | Constraint
 
